@@ -79,8 +79,8 @@ Times vary by machine.
 
 ## Data sources
 
-- Bureau of Transportation Statistics. (2026). *Reporting carrier on-time performance (1987–present), January 2026* [Data set]. U.S. Department of Transportation.
-- National Centers for Environmental Information. (2026). *Local climatological data (LCD) version 2, station USW00013874* [Data set]. NOAA.
+- Bureau of Transportation Statistics. (2026). *Reporting carrier on-time performance (1987–present), January 2026* [Data set]. U.S. Department of Transportation. https://transtats.bts.gov/Fields.asp?gnoyr_VQ=FGJ
+- National Centers for Environmental Information. (2026). *Local climatological data (LCD) version 2, station USW00013874, Hartsfield-Jackson Atlanta International Airport* [Data set]. NOAA. https://www.ncei.noaa.gov/access/search/data-search/local-climatological-data-v2
 
 Both are U.S. government works.
 
