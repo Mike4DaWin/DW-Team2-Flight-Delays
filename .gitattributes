@@ -1,0 +1,4 @@
+# keep CSV and zip bytes as-is so LOAD DATA ... LINES TERMINATED BY '\n' works on every OS
+data/** binary
+*.sql text eol=lf
+*.sh text eol=lf
